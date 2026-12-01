@@ -7,7 +7,6 @@ export interface ProfileMedia {
 
 export interface ProfileData {
   name: string;
-  verifiedIcon: string;
   location: string;
   role: string;
   email: string;
@@ -40,11 +39,12 @@ export interface ProjectItem {
   link: string;
 }
 
+export type SocialIconName = "linkedin" | "github";
+
 export interface SocialLink {
   name: string;
   url: string;
-  lightIcon: string;
-  darkIcon: string;
+  icon: SocialIconName;
 }
 
 export interface FooterData {

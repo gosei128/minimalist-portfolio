@@ -1,23 +1,19 @@
+import { Layers } from "lucide-react";
 import { Card } from "../common/Card";
 import type { TechStackCategory } from "../../types/portfolio";
 
 interface TechStackSectionProps {
   categories: TechStackCategory[];
-  isDark: boolean;
 }
 
 /**
  * Displays categorized technology stack badges.
  */
-export function TechStackSection({ categories, isDark }: TechStackSectionProps) {
+export function TechStackSection({ categories }: TechStackSectionProps) {
   return (
     <Card>
       <h2 className="text-lg font-bold flex items-center gap-2 mb-3">
-        <img
-          src={isDark ? "/assets/images/layers-light.png" : "/assets/images/layers-dark.png"}
-          alt=""
-          className="w-5 h-5"
-        />
+        <Layers className="w-5 h-5 shrink-0" />
         <span>Tech Stack</span>
       </h2>
 

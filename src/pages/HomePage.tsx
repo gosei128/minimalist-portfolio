@@ -28,8 +28,8 @@ export function HomePage({ data, isDark, onToggleTheme }: HomePageProps) {
 
       <div className="w-full grid grid-cols-1 lg:grid-cols-12 gap-4 mt-4 animate-fade-in-up">
         <section className="lg:col-span-8 flex flex-col gap-4">
-          <AboutSection about={data.about} isDark={isDark} />
-          <ProjectsSection projects={data.projects} isDark={isDark} />
+          <AboutSection about={data.about} />
+          <ProjectsSection projects={data.projects} />
           <GitHubContributionsSection
             username={data.profile.githubUsername}
             isDark={isDark}
@@ -38,16 +38,12 @@ export function HomePage({ data, isDark, onToggleTheme }: HomePageProps) {
 
         <aside className="lg:col-span-4 flex flex-col gap-4">
           <ClockCard />
-          <EducationSection education={data.education} isDark={isDark} />
-          <TechStackSection categories={data.techStack} isDark={isDark} />
+          <EducationSection education={data.education} />
+          <TechStackSection categories={data.techStack} />
         </aside>
       </div>
 
-      <Footer
-        footer={data.footer}
-        email={data.profile.email}
-        isDark={isDark}
-      />
+      <Footer footer={data.footer} email={data.profile.email} />
     </main>
   );
 }

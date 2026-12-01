@@ -1,12 +1,12 @@
 import { useRef, useState } from "react";
 import { Link } from "react-router-dom";
+import { ArrowRight, PanelsTopLeft } from "lucide-react";
 import { Card } from "../common/Card";
 import { ProjectCard } from "../common/ProjectCard";
 import type { ProjectItem } from "../../types/portfolio";
 
 interface ProjectsSectionProps {
   projects: ProjectItem[];
-  isDark: boolean;
 }
 
 const SWIPE_THRESHOLD_PX = 45;
@@ -39,7 +39,7 @@ const POSITION_CLASSES: Record<CardPosition, string> = {
 /**
  * Interactive fanned card-deck project carousel with swipe/drag, click-to-focus, and View All link.
  */
-export function ProjectsSection({ projects, isDark }: ProjectsSectionProps) {
+export function ProjectsSection({ projects }: ProjectsSectionProps) {
   const [activeIndex, setActiveIndex] = useState(0);
   const [dragOffset, setDragOffset] = useState(0);
   const [isDragging, setIsDragging] = useState(false);
@@ -83,15 +83,7 @@ export function ProjectsSection({ projects, isDark }: ProjectsSectionProps) {
     <Card className="hover:translate-y-0 overflow-hidden">
       <div className="flex items-center justify-between gap-2 mb-4">
         <h2 className="text-lg font-bold flex items-center gap-2">
-          <img
-            src={
-              isDark
-                ? "/assets/images/panels-top-left-light.png"
-                : "/assets/images/panels-top-left-dark.png"
-            }
-            alt=""
-            className="w-5 h-5"
-          />
+          <PanelsTopLeft className="w-5 h-5 shrink-0" />
           <span>Projects</span>
         </h2>
 
@@ -100,7 +92,7 @@ export function ProjectsSection({ projects, isDark }: ProjectsSectionProps) {
           className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-neutral-200 dark:border-[#414144] text-xs font-semibold tracking-wide text-neutral-700 dark:text-neutral-200 hover:bg-neutral-100 dark:hover:bg-[#1f1f23] transition-colors"
         >
           <span>ALL PROJECTS</span>
-          <span aria-hidden="true">→</span>
+          <ArrowRight className="w-3.5 h-3.5" />
         </Link>
       </div>
 

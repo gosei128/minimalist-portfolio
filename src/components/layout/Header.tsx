@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { BadgeCheck, FileText, Mail, Moon, Sun } from "lucide-react";
 import type { ProfileData } from "../../types/portfolio";
 
 interface HeaderProps {
@@ -48,10 +49,9 @@ export function Header({ profile, isDark, onToggleTheme }: HeaderProps) {
         <div className="w-full flex flex-col items-center md:items-start text-center md:text-left">
           <h1 className="text-3xl sm:text-4xl font-bold tracking-tight flex items-center gap-2 mb-1">
             {profile.name}
-            <img
-              src={profile.verifiedIcon}
-              alt="Verified"
-              className="w-7 h-7 object-contain"
+            <BadgeCheck
+              aria-label="Verified"
+              className="w-7 h-7 text-sky-500 shrink-0"
             />
           </h1>
 
@@ -69,7 +69,7 @@ export function Header({ profile, isDark, onToggleTheme }: HeaderProps) {
               href={`mailto:${profile.email}`}
               className="flex-1 md:flex-initial inline-flex items-center justify-center gap-2 px-3 py-1.5 rounded-lg bg-neutral-900 dark:bg-neutral-100 text-white dark:text-neutral-900 text-xs sm:text-sm font-semibold transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_5px_20px_1px_rgb(209,208,208)] dark:hover:shadow-[0_5px_20px_1px_rgba(255,255,255,0.15)]"
             >
-              <img src="/assets/images/mail.png" alt="" className="w-4 h-4 dark:invert" />
+              <Mail className="w-4 h-4 shrink-0" />
               <span>Send Email</span>
             </a>
 
@@ -79,7 +79,7 @@ export function Header({ profile, isDark, onToggleTheme }: HeaderProps) {
               rel="noopener noreferrer"
               className="flex-1 md:flex-initial inline-flex items-center justify-center gap-2 px-3 py-1.5 rounded-lg border border-neutral-400 dark:border-[#555] bg-white dark:bg-transparent text-neutral-900 dark:text-neutral-200 hover:dark:bg-white hover:dark:text-black text-xs sm:text-sm font-semibold transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_5px_20px_1px_rgb(209,208,208)] dark:hover:shadow-[0_5px_20px_1px_rgba(255,255,255,0.15)]"
             >
-              <img src="/assets/images/file-text.png" alt="" className="w-4 h-4 dark:invert" />
+              <FileText className="w-4 h-4 shrink-0" />
               <span>Download my CV</span>
             </a>
           </div>
@@ -91,11 +91,11 @@ export function Header({ profile, isDark, onToggleTheme }: HeaderProps) {
           aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}
           className="absolute top-3 right-3 md:static shrink-0 w-10 h-10 rounded-lg border border-neutral-300 dark:border-[#414144] bg-[#f1f2f3] dark:bg-[#1f1f23] flex items-center justify-center cursor-pointer transition-colors"
         >
-          <img
-            src={isDark ? "/assets/images/sun.png" : "/assets/images/moon.png"}
-            alt=""
-            className="w-5 h-5"
-          />
+          {isDark ? (
+            <Sun className="w-5 h-5 text-amber-400" />
+          ) : (
+            <Moon className="w-5 h-5 text-neutral-700" />
+          )}
         </button>
       </div>
     </header>

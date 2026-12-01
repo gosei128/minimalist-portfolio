@@ -1,7 +1,6 @@
 {
   "profile": {
     "name": "Roni Sore",
-    "verifiedIcon": "/assets/images/icons8-verified-48.png",
     "location": "Based in Philippines",
     "role": "Aspiring FullStack Developer",
     "email": "ronisore360@gmail.com",
@@ -91,14 +90,12 @@
       {
         "name": "LinkedIn",
         "url": "https://www.linkedin.com/in/roni-sore-0a42b3394",
-        "lightIcon": "/assets/images/linkedin-dark.png",
-        "darkIcon": "/assets/images/linkedin-light.png"
+        "icon": "linkedin"
       },
       {
         "name": "GitHub",
         "url": "https://github.com/gosei128",
-        "lightIcon": "/assets/images/github-dark.png",
-        "darkIcon": "/assets/images/github.png"
+        "icon": "github"
       }
     ]
   }

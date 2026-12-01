@@ -1,3 +1,4 @@
+import { GitBranch } from "lucide-react";
 import { GitHubCalendar } from "react-github-calendar";
 import { Card } from "../common/Card";
 
@@ -17,15 +18,7 @@ export function GitHubContributionsSection({
     <Card>
       <div className="flex items-center justify-between gap-2 mb-3">
         <h2 className="text-lg font-bold flex items-center gap-2">
-          <img
-            src={
-              isDark
-                ? "/assets/images/github.png"
-                : "/assets/images/github-dark.png"
-            }
-            alt=""
-            className="w-5 h-5"
-          />
+          <GitBranch className="w-5 h-5 shrink-0" />
           <span>GitHub Contributions</span>
         </h2>
 

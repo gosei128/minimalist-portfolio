@@ -33,13 +33,13 @@ export function GitHubContributionsSection({
       </div>
 
       <div className="w-full overflow-x-auto pb-1">
-        <div className="min-w-[540px] flex justify-center">
+        <div className="min-w-[680px] flex justify-center">
           <GitHubCalendar
             username={username}
             colorScheme={isDark ? "dark" : "light"}
-            blockSize={11}
-            blockMargin={3}
-            fontSize={12}
+            blockSize={13}
+            blockMargin={4}
+            fontSize={13}
           />
         </div>
       </div>

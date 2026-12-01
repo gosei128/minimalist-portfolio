@@ -36,24 +36,43 @@
         "React",
         "Next.js",
         "Tailwind CSS",
-        "Bootstrap",
         "TypeScript"
       ]
     },
     {
       "label": "Backend",
-      "items": ["Node.js", "Express.js", "FastAPI", "PostgreSQL", "MongoDB"]
+      "items": ["Node.js", "Express.js", "Python", "FastAPI", "PostgreSQL", "MongoDB"]
     },
     {
       "label": "Tools",
-      "items": ["Git & GitHub", "Figma", "Postman", "FlutterFlow"]
+      "items": ["Git & GitHub", "Figma", "Postman"]
     }
   ],
+  "whatIDo": {
+    "title": "What I Do",
+    "items": [
+      {
+        "title": "Full-Stack Web Apps",
+        "subtitle": "React, Next.js & TypeScript",
+        "icon": "globe"
+      },
+      {
+        "title": "Mobile-First Systems",
+        "subtitle": "Flutter & responsive UIs",
+        "icon": "smartphone"
+      },
+      {
+        "title": "APIs & Databases",
+        "subtitle": "Node.js, FastAPI & PostgreSQL",
+        "icon": "database"
+      }
+    ]
+  },
   "projects": [
     {
       "id": "Qoala",
       "title": "Qoala",
-      "description": "Mobile First Queue Management System for STI COllege Malolos",
+      "description": "Mobile First Queue Management System for STI College Malolos",
       "image": "/assets/project-screenshots/TaskFLow.png",
       "link": "https://task-flow-theta-lemon.vercel.app/"
     },

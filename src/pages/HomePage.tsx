@@ -7,6 +7,7 @@ import { GitHubContributionsSection } from "../components/sections/GitHubContrib
 import { ClockCard } from "../components/sections/ClockCard";
 import { EducationSection } from "../components/sections/EducationSection";
 import { TechStackSection } from "../components/sections/TechStackSection";
+import { WhatIDoSection } from "../components/sections/WhatIDoSection";
 
 interface HomePageProps {
   data: PortfolioData;
@@ -30,17 +31,21 @@ export function HomePage({ data, isDark, onToggleTheme }: HomePageProps) {
         <section className="lg:col-span-8 flex flex-col gap-4">
           <AboutSection about={data.about} />
           <ProjectsSection projects={data.projects} />
-          <GitHubContributionsSection
-            username={data.profile.githubUsername}
-            isDark={isDark}
-          />
         </section>
 
         <aside className="lg:col-span-4 flex flex-col gap-4">
           <ClockCard />
           <EducationSection education={data.education} />
           <TechStackSection categories={data.techStack} />
+          <WhatIDoSection whatIDo={data.whatIDo} />
         </aside>
+      </div>
+
+      <div className="w-full mt-4 animate-fade-in-up">
+        <GitHubContributionsSection
+          username={data.profile.githubUsername}
+          isDark={isDark}
+        />
       </div>
 
       <Footer footer={data.footer} email={data.profile.email} />

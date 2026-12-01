@@ -57,11 +57,25 @@ export interface FooterData {
   socials: SocialLink[];
 }
 
+export type WhatIDoIconName = "globe" | "smartphone" | "database";
+
+export interface WhatIDoItem {
+  title: string;
+  subtitle: string;
+  icon: WhatIDoIconName;
+}
+
+export interface WhatIDoData {
+  title: string;
+  items: WhatIDoItem[];
+}
+
 export interface PortfolioData {
   profile: ProfileData;
   about: AboutData;
   education: EducationData;
   techStack: TechStackCategory[];
+  whatIDo: WhatIDoData;
   projects: ProjectItem[];
   footer: FooterData;
 }

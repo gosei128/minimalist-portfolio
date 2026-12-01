@@ -61,13 +61,12 @@ export function ProjectsPage({ data, isDark, onToggleTheme }: ProjectsPageProps)
           </span>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div className="flex flex-col gap-5">
           {data.projects.map((project) => (
             <ProjectCard
               key={project.id}
               project={project}
-              className="h-[280px] hover:-translate-y-1 hover:shadow-[0_15px_25px_1px_rgb(242,241,241)] dark:hover:shadow-[0_15px_25px_1px_rgb(28,28,28)]"
-              imageHeightClass="h-[145px]"
+              layout="horizontal"
             />
           ))}
         </div>

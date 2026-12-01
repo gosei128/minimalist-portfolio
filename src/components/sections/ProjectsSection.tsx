@@ -111,7 +111,7 @@ export function ProjectsSection({ projects }: ProjectsSectionProps) {
         onPointerUp={finishDrag}
         onPointerCancel={finishDrag}
         onPointerLeave={finishDrag}
-        className="relative w-full h-[325px] sm:h-[345px] flex items-center justify-center overflow-hidden touch-pan-y select-none cursor-grab active:cursor-grabbing focus:outline-none"
+        className="relative w-full h-[315px] sm:h-[330px] flex items-center justify-center overflow-hidden touch-pan-y select-none cursor-grab active:cursor-grabbing focus:outline-none"
       >
         {projects.map((project, index) => {
           const position = getCardPosition(index, activeIndex, total);
@@ -132,7 +132,7 @@ export function ProjectsSection({ projects }: ProjectsSectionProps) {
                     }
                   : undefined
               }
-              className={`absolute w-[76%] max-w-[300px] sm:w-[340px] sm:max-w-none ${
+              className={`absolute w-[78%] max-w-[320px] sm:w-[360px] sm:max-w-none ${
                 isDragging && isCenter
                   ? "transition-none"
                   : "transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]"
@@ -141,8 +141,7 @@ export function ProjectsSection({ projects }: ProjectsSectionProps) {
               <div className={!isCenter ? "pointer-events-none" : ""}>
                 <ProjectCard
                   project={project}
-                  className="h-[285px] sm:h-[305px]"
-                  imageHeightClass="h-[145px] sm:h-[165px]"
+                  className="h-[280px] sm:h-[295px]"
                 />
               </div>
             </div>

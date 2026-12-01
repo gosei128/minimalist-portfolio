@@ -72,30 +72,36 @@
     {
       "id": "Qoala",
       "title": "Qoala",
-      "description": "Mobile First Queue Management System for STI College Malolos",
-      "image": "/assets/project-screenshots/TaskFLow.png",
-      "link": "https://task-flow-theta-lemon.vercel.app/"
+      "description": "A Capstone project for STI College Malolos. A Mobile First Queue Management System.",
+      "image": "/assets/project-screenshots/qoala_logo.png",
+      "link": "https://qoalaweb.vercel.app/",
+      "type": "app",
+      "tags": ["QUEUE MANAGEMENT", "MOBILE FIRST"]
     },
     {
       "id": "browser-extension-manager",
       "title": "Browser Extension Manager",
       "description": "A landing page of browser extension manager",
       "image": "/assets/project-screenshots/preview.jpg",
-      "link": "https://browser-extensions-manager-flax.vercel.app/"
+      "link": "https://browser-extensions-manager-flax.vercel.app/",
+      "type": "web"
     },
     {
       "id": "Rino",
-      "title": "Rino : A Gamified fitness tracker",
-      "description": "A offline first workout, calorie, water and weight lost tracker",
-      "image": "",
-      "link": "#"
+      "title": "Rino — Gamified Fitness Tracker",
+      "description": "An offline-first workout, calorie, water, and weight loss tracker.",
+      "image": "/assets/project-screenshots/rhino-logo-v2.jpg",
+      "link": "#",
+      "type": "app",
+      "tags": ["FITNESS APP", "OFFLINE FIRST"]
     },
     {
       "id": "project-4",
       "title": "Project 4",
       "description": "Description 4",
       "image": "",
-      "link": "#"
+      "link": "#",
+      "type": "web"
     }
   ],
   "footer": {

@@ -5,24 +5,98 @@ interface ProjectCardProps {
   project: ProjectItem;
   layout?: "vertical" | "horizontal";
   className?: string;
-  imageHeightClass?: string;
 }
 
 /**
- * Reusable project card supporting vertical (carousel) and horizontal (list page) layouts.
+ * Reusable project card supporting app-showcase style (`type: "app"`) and
+ * screenshot-banner style (`type: "web"`) across vertical and horizontal layouts.
  */
 export function ProjectCard({
   project,
   layout = "vertical",
   className = "",
-  imageHeightClass = "h-[160px] sm:h-[190px]",
 }: ProjectCardProps) {
   const isExternal = project.link.startsWith("http");
+  const isPlaceholder = project.link === "#";
+  const hoverShadowClass =
+    layout === "horizontal"
+      ? "hover:-translate-y-0.5 hover:shadow-[0_15px_25px_1px_rgb(242,241,241)] dark:hover:shadow-[0_15px_25px_1px_rgb(28,28,28)]"
+      : "";
+
+  if (project.type === "app") {
+    return (
+      <article
+        className={`rounded-2xl border border-neutral-200 dark:border-[#414144] bg-white dark:bg-[#131316] p-4 sm:p-5 flex flex-col justify-between gap-4 transition-all duration-300 ${hoverShadowClass} ${className}`}
+      >
+        <div className="flex flex-col gap-3.5">
+          {project.tags && project.tags.length > 0 && (
+            <div className="flex flex-wrap items-center gap-1.5">
+              {project.tags.map((tag, index) => (
+                <span
+                  key={tag}
+                  className={`px-2.5 py-0.5 rounded-full text-[10px] sm:text-[11px] font-semibold tracking-wider uppercase ${
+                    index === 0
+                      ? "bg-neutral-900 text-white dark:bg-neutral-100 dark:text-neutral-900"
+                      : "border border-neutral-200 dark:border-[#414144] text-neutral-500 dark:text-neutral-400"
+                  }`}
+                >
+                  {tag}
+                </span>
+              ))}
+            </div>
+          )}
+
+          <div className="flex items-center gap-3.5">
+            <div className="w-14 h-14 rounded-2xl border border-neutral-200 dark:border-[#414144] bg-neutral-100 dark:bg-[#1f1f23] flex items-center justify-center overflow-hidden shrink-0">
+              {project.image ? (
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  draggable={false}
+                  className="w-full h-full object-cover select-none"
+                />
+              ) : (
+                <span className="text-lg font-bold text-neutral-700 dark:text-neutral-200 select-none">
+                  {project.title.charAt(0).toUpperCase()}
+                </span>
+              )}
+            </div>
+
+            <h3 className="text-base sm:text-lg font-semibold leading-snug">
+              {project.title}
+            </h3>
+          </div>
+
+          <p className="text-xs sm:text-sm text-neutral-500 dark:text-neutral-400 leading-relaxed line-clamp-2">
+            {project.description}
+          </p>
+        </div>
+
+        <div className="pt-1">
+          {isPlaceholder ? (
+            <span className="inline-flex items-center justify-center px-4 py-2 rounded-lg border border-neutral-200 dark:border-[#414144] text-xs font-medium text-neutral-400 dark:text-neutral-500 cursor-default">
+              Coming Soon
+            </span>
+          ) : (
+            <a
+              href={project.link}
+              target={isExternal ? "_blank" : undefined}
+              rel={isExternal ? "noopener noreferrer" : undefined}
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg border border-neutral-200 dark:border-[#414144] text-xs sm:text-sm font-medium text-neutral-700 dark:text-neutral-200 hover:bg-neutral-100 dark:hover:bg-[#1f1f23] transition-colors"
+            >
+              <span>View Project</span>
+              <ArrowUpRight className="w-4 h-4" />
+            </a>
+          )}
+        </div>
+      </article>
+    );
+  }
 
   if (layout === "horizontal") {
     return (
       <article
-        className={`rounded-xl border border-neutral-200 dark:border-[#414144] bg-white dark:bg-[#131316] p-4 sm:p-5 flex flex-col sm:flex-row gap-4 sm:gap-5 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_15px_25px_1px_rgb(242,241,241)] dark:hover:shadow-[0_15px_25px_1px_rgb(28,28,28)] ${className}`}
+        className={`rounded-2xl border border-neutral-200 dark:border-[#414144] bg-white dark:bg-[#131316] p-4 sm:p-5 flex flex-col sm:flex-row gap-4 sm:gap-5 transition-all duration-300 ${hoverShadowClass} ${className}`}
       >
         <div className="w-full sm:w-56 md:w-64 h-44 sm:h-40 rounded-lg bg-neutral-100 dark:bg-[#1f1f23] flex items-center justify-center overflow-hidden shrink-0">
           {project.image ? (
@@ -65,11 +139,9 @@ export function ProjectCard({
 
   return (
     <article
-      className={`rounded-xl border border-neutral-200 dark:border-[#414144] bg-white dark:bg-[#131316] overflow-hidden flex flex-col transition-all duration-300 ${className}`}
+      className={`rounded-2xl border border-neutral-200 dark:border-[#414144] bg-white dark:bg-[#131316] overflow-hidden flex flex-col transition-all duration-300 ${className}`}
     >
-      <div
-        className={`${imageHeightClass} w-full bg-neutral-100 dark:bg-[#1f1f23] flex items-center justify-center overflow-hidden shrink-0`}
-      >
+      <div className="h-[145px] sm:h-[160px] w-full bg-neutral-100 dark:bg-[#1f1f23] flex items-center justify-center overflow-hidden shrink-0">
         {project.image ? (
           <img
             src={project.image}
@@ -87,7 +159,7 @@ export function ProjectCard({
       <div className="p-4 flex flex-col justify-between flex-1 gap-3">
         <div>
           <h3 className="text-base font-semibold">{project.title}</h3>
-          <p className="text-xs sm:text-sm text-neutral-500 dark:text-neutral-400 leading-snug mt-1">
+          <p className="text-xs sm:text-sm text-neutral-500 dark:text-neutral-400 leading-snug mt-1 line-clamp-2">
             {project.description}
           </p>
         </div>

@@ -37,6 +37,8 @@ export interface ProjectItem {
   description: string;
   image: string;
   link: string;
+  type?: "app" | "web";
+  tags?: string[];
 }
 
 export type SocialIconName = "linkedin" | "github";

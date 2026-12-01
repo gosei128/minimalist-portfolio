@@ -1,0 +1,104 @@
+{
+  "profile": {
+    "name": "Roni Sore",
+    "verifiedIcon": "/assets/images/icons8-verified-48.png",
+    "location": "Based in Philippines",
+    "role": "Aspiring FullStack Developer",
+    "email": "ronisore360@gmail.com",
+    "cvUrl": "/assets/Roni_CV.pdf",
+    "media": {
+      "lightVideo": "/assets/images/with-shades.mp4",
+      "lightImage": "/assets/images/with-shades.png",
+      "darkVideo": "/assets/images/to-night.mp4",
+      "darkImage": "/assets/images/night-mode-pfp.png"
+    }
+  },
+  "about": {
+    "title": "About me",
+    "paragraphs": [
+      "I’m a 3rd-year IT student at STI and an aspiring Full-Stack Developer passionate about building practical and scalable web applications. I enjoy turning ideas into real systems, from designing user interfaces to developing backend APIs and databases.",
+      "My current focus is on the MERN stack and Next.js, where I’m actively improving my skills in TypeScript, backend architecture, and modern web development practices. I like learning by building projects, experimenting with new tools, and continuously refining my code to follow clean and maintainable patterns.",
+      "As I continue my journey in software development, my goal is to grow into a skilled developer who can create scalable, efficient, and meaningful applications."
+    ]
+  },
+  "education": {
+    "title": "Education",
+    "degree": "BS Information Technology - STI College Malolos",
+    "period": "Aug 2023 - Aug 2027"
+  },
+  "techStack": [
+    {
+      "label": "Frontend",
+      "items": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Next.js",
+        "Tailwind CSS",
+        "Bootstrap",
+        "TypeScript"
+      ]
+    },
+    {
+      "label": "Backend",
+      "items": ["Node.js", "Express.js", "FastAPI", "PostgreSQL", "MongoDB"]
+    },
+    {
+      "label": "Tools",
+      "items": ["Git & GitHub", "Figma", "Postman", "FlutterFlow"]
+    }
+  ],
+  "projects": [
+    {
+      "id": "Qoala",
+      "title": "Qoala",
+      "description": "Mobile First Queue Management System for STI COllege Malolos",
+      "image": "/assets/project-screenshots/TaskFLow.png",
+      "link": "https://task-flow-theta-lemon.vercel.app/"
+    },
+    {
+      "id": "browser-extension-manager",
+      "title": "Browser Extension Manager",
+      "description": "A landing page of browser extension manager",
+      "image": "/assets/project-screenshots/preview.jpg",
+      "link": "https://browser-extensions-manager-flax.vercel.app/"
+    },
+    {
+      "id": "project-3",
+      "title": "Project 3",
+      "description": "Description 3",
+      "image": "",
+      "link": "#"
+    },
+    {
+      "id": "project-4",
+      "title": "Project 4",
+      "description": "Description 4",
+      "image": "",
+      "link": "#"
+    }
+  ],
+  "footer": {
+    "headingPrefix": "Let's work",
+    "headingHighlight": "together!",
+    "subtitle": "I can help develop solutions that will help you grow your business",
+    "getInTouchLabel": "GET IN TOUCH",
+    "copyright": "© 2026 Roni. All rights are reserved.",
+    "builtWith": "Built with React, TypeScript, and Tailwind CSS",
+    "socials": [
+      {
+        "name": "LinkedIn",
+        "url": "https://www.linkedin.com/in/roni-sore-0a42b3394",
+        "lightIcon": "/assets/images/linkedin-dark.png",
+        "darkIcon": "/assets/images/linkedin-light.png"
+      },
+      {
+        "name": "GitHub",
+        "url": "https://github.com/heckerman-gg",
+        "lightIcon": "/assets/images/github-dark.png",
+        "darkIcon": "/assets/images/github.png"
+      }
+    ]
+  }
+}

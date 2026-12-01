@@ -1,0 +1,66 @@
+export interface ProfileMedia {
+  lightVideo: string;
+  lightImage: string;
+  darkVideo: string;
+  darkImage: string;
+}
+
+export interface ProfileData {
+  name: string;
+  verifiedIcon: string;
+  location: string;
+  role: string;
+  email: string;
+  cvUrl: string;
+  media: ProfileMedia;
+}
+
+export interface AboutData {
+  title: string;
+  paragraphs: string[];
+}
+
+export interface EducationData {
+  title: string;
+  degree: string;
+  period: string;
+}
+
+export interface TechStackCategory {
+  label: string;
+  items: string[];
+}
+
+export interface ProjectItem {
+  id: string;
+  title: string;
+  description: string;
+  image: string;
+  link: string;
+}
+
+export interface SocialLink {
+  name: string;
+  url: string;
+  lightIcon: string;
+  darkIcon: string;
+}
+
+export interface FooterData {
+  headingPrefix: string;
+  headingHighlight: string;
+  subtitle: string;
+  getInTouchLabel: string;
+  copyright: string;
+  builtWith: string;
+  socials: SocialLink[];
+}
+
+export interface PortfolioData {
+  profile: ProfileData;
+  about: AboutData;
+  education: EducationData;
+  techStack: TechStackCategory[];
+  projects: ProjectItem[];
+  footer: FooterData;
+}

@@ -6,6 +6,7 @@
     "role": "Aspiring FullStack Developer",
     "email": "ronisore360@gmail.com",
     "cvUrl": "/assets/Roni_CV.pdf",
+    "githubUsername": "gosei128",
     "media": {
       "lightVideo": "/assets/images/with-shades.mp4",
       "lightImage": "/assets/images/with-shades.png",
@@ -65,9 +66,9 @@
       "link": "https://browser-extensions-manager-flax.vercel.app/"
     },
     {
-      "id": "project-3",
-      "title": "Project 3",
-      "description": "Description 3",
+      "id": "Rino",
+      "title": "Rino : A Gamified fitness tracker",
+      "description": "A offline first workout, calorie, water and weight lost tracker",
       "image": "",
       "link": "#"
     },
@@ -95,7 +96,7 @@
       },
       {
         "name": "GitHub",
-        "url": "https://github.com/heckerman-gg",
+        "url": "https://github.com/gosei128",
         "lightIcon": "/assets/images/github-dark.png",
         "darkIcon": "/assets/images/github.png"
       }

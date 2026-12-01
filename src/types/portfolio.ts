@@ -12,6 +12,7 @@ export interface ProfileData {
   role: string;
   email: string;
   cvUrl: string;
+  githubUsername: string;
   media: ProfileMedia;
 }
 

@@ -1,0 +1,11 @@
+# Dependencies
+node_modules
+
+# Build outputs
+dist
+dist-ssr
+*.local
+
+# Cache & OS files
+.vite
+.DS_Store

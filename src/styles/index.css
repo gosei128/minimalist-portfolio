@@ -55,3 +55,17 @@
 .animate-fade-in-up {
   animation: fadeInUp 0.5s ease-in-out both;
 }
+
+@keyframes shimmerSweep {
+  0%,
+  55% {
+    transform: translateX(-140%) skewX(-20deg);
+  }
+  100% {
+    transform: translateX(240%) skewX(-20deg);
+  }
+}
+
+.animate-shimmer {
+  animation: shimmerSweep 3.8s ease-in-out infinite;
+}

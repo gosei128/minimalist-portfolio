@@ -4,6 +4,7 @@ import type { PortfolioData } from "./types/portfolio";
 import { useTheme } from "./hooks/useTheme";
 import { HomePage } from "./pages/HomePage";
 import { ProjectsPage } from "./pages/ProjectsPage";
+import { FloatingCta } from "./components/common/FloatingCta";
 
 const portfolioData = portfolioJson as PortfolioData;
 
@@ -14,7 +15,7 @@ export function App() {
   const { isDark, toggleTheme } = useTheme();
 
   return (
-    <div className="min-h-screen bg-white dark:bg-[#131316] text-neutral-900 dark:text-[#cccccc] transition-colors duration-300">
+    <div className="min-h-screen pb-20 bg-white dark:bg-[#131316] text-neutral-900 dark:text-[#cccccc] transition-colors duration-300">
       <BrowserRouter>
         <Routes>
           <Route
@@ -48,6 +49,7 @@ export function App() {
             }
           />
         </Routes>
+        <FloatingCta email={portfolioData.profile.email} />
       </BrowserRouter>
     </div>
   );

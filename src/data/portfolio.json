@@ -34,14 +34,14 @@
         "CSS",
         "JavaScript",
         "React",
-        "Next.js",
+        "NextJS",
         "Tailwind CSS",
         "TypeScript"
       ]
     },
     {
       "label": "Backend",
-      "items": ["Node.js", "Express.js", "Python", "FastAPI", "PostgreSQL", "MongoDB"]
+      "items": ["Node.js", "Express.js", "Python", "FastAPI", "PostgreSQL", "MongoDB", "MySQL", "SQLite"]
     },
     {
       "label": "Tools",
@@ -71,12 +71,13 @@
   "projects": [
     {
       "id": "Qoala",
-      "title": "Qoala",
-      "description": "A Capstone project for STI College Malolos. A Mobile First Queue Management System.",
+      "title": "Qoala - A Smartqueue System",
+      "description": "A Capstone project for STI College Malolos. A Mobile and Web application queue Management System.",
       "image": "/assets/project-screenshots/qoala_logo.png",
       "link": "https://qoalaweb.vercel.app/",
       "type": "app",
-      "tags": ["QUEUE MANAGEMENT", "MOBILE FIRST"]
+      "tags": ["QUEUE MANAGEMENT", "MOBILE FIRST", "WEB DASHBOARD"],
+      "tools": ["React Native & React", "Express", "Socket.io", "Prisma ORM", "PostgreSQL", "Expo App" ]
     },
     {
       "id": "browser-extension-manager",
@@ -84,7 +85,8 @@
       "description": "A landing page of browser extension manager",
       "image": "/assets/project-screenshots/preview.jpg",
       "link": "https://browser-extensions-manager-flax.vercel.app/",
-      "type": "web"
+      "type": "web",
+      "tools": ["React"]
     },
     {
       "id": "Rino",
@@ -93,12 +95,13 @@
       "image": "/assets/project-screenshots/rhino-logo-v2.jpg",
       "link": "#",
       "type": "app",
-      "tags": ["FITNESS APP", "OFFLINE FIRST"]
+      "tags": ["FITNESS APP", "OFFLINE FIRST"],
+      "tools": ["React Native", "SQLite", "Expo App"]
     },
     {
-      "id": "project-4",
-      "title": "Project 4",
-      "description": "Description 4",
+      "id": "url-shortener",
+      "title": "Url shorterner : System design project",
+      "description": "Practicing system design by buidling url-shortener from scratch",
       "image": "",
       "link": "#",
       "type": "web"

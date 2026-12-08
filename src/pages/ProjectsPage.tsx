@@ -14,7 +14,11 @@ interface ProjectsPageProps {
 /**
  * Dedicated page showcasing all portfolio projects in a responsive grid.
  */
-export function ProjectsPage({ data, isDark, onToggleTheme }: ProjectsPageProps) {
+export function ProjectsPage({
+  data,
+  isDark,
+  onToggleTheme,
+}: ProjectsPageProps) {
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
